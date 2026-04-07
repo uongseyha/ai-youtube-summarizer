@@ -4,7 +4,7 @@ A Retrieval-Augmented Generation (RAG) application that extracts YouTube video t
 
 ---
 
-## AI RAG YouTube Summarizer
+## Demo Walkthrough
 
 <video controls src="https://github.com/user-attachments/assets/bb68e300-f441-4bc5-a449-3aeaf3294ae6" title="AI RAG YouTube Summarizer"></video>
 
